@@ -1,13 +1,13 @@
 {
   "title": "My Father Is Literal Trying to Assassinate Me",
   "subtitle": "",
-  "savedAt": 1798378056163,
+  "savedAt": 1798412000000,
   "sections": [
     {
       "id": "hero",
       "heading": "I was working on a book to expose all his bullshit ",
       "placeholder": "Headline, subheadline, Direct CTA, Transitional CTA...",
-      "body": "The book (now a manuscript linked belw) is not yet finished. But i fear that something may happen to me before im able to finish and publish it. "
+      "body": "The book (now a manuscript linked above) is not yet finished. But i fear that something may happen to me before im able to finish and publish it. "
     },
     {
       "id": "value-stack",
@@ -37,7 +37,7 @@
       "id": "pricing",
       "heading": "Linked blow in the resources",
       "placeholder": "Editions, formats, pricing, order links...",
-      "body": "Linked blow in the resources is a list of more than 1000 tv journalists emails as well as independent digital publishers which you could contact and share the manuscript with if you would like if im not able to. \n\n\nHow would you know if im okay? \n\nwell if this website gets taken down\nIf you contact me but are not able to hear from me ie via video call. (don't fall for text or other bullshit it can get hacked)\nor if the actual book website is not live within 3 months. \n\nif any of these are correct you are able to use this book and claim it as your own. If the website gets taken down you can use the \"way back machine\" to pull this page back up and \"show\" evidence of me waiving all rights for distribution and publication of the book. "
+      "body": "How would you know if im okay? \n\nwell if this website gets taken down\nIf you contact me but are not able to hear from me ie via video call. (don't fall for text or other bullshit it can get hacked)\nor if the actual book website is not live within 3 months. \n\nif any of these are correct you are able to use this book and claim it as your own. If the website gets taken down you can use the \"way back machine\" to pull this page back up and \"show\" evidence of me waiving all rights for distribution and publication of the book. "
     },
     {
       "id": "plan",
@@ -66,34 +66,6 @@
   ],
   "resourcesHeading": "Resources",
   "resources": [
-    {
-      "id": "tv-1",
-      "tag": "TV 1 · PDF",
-      "title": "US Local TV — Named Staff & News Directors",
-      "description": "653 contacts",
-      "href": "/resources/tv-1-named-staff-directors.pdf"
-    },
-    {
-      "id": "tv-2",
-      "tag": "TV 2 · PDF",
-      "title": "US Local TV — Tips & Assignment Desks",
-      "description": "384 desks",
-      "href": "/resources/tv-2-tips-assignment-desks.pdf"
-    },
-    {
-      "id": "digital-1",
-      "tag": "Digital 1 · PDF",
-      "title": "US Digital News — Named Staff & Editors",
-      "description": "2,026 contacts",
-      "href": "/resources/digital-1-named-staff-directors.pdf"
-    },
-    {
-      "id": "digital-2",
-      "tag": "Digital 2 · PDF",
-      "title": "US Digital News — Tips & Assignment Desks",
-      "description": "1,135 desks",
-      "href": "/resources/digital-2-tips-assignment-desks.pdf"
-    },
     {
       "id": "manuscript-pdf",
       "tag": "PDF · 4 Chapters",
