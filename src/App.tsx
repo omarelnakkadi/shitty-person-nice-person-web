@@ -67,10 +67,27 @@ function readLocalDraft(): OutlineContent | null {
   }
 }
 
+declare global {
+  interface Window {
+    __INITIAL_CONTENT__?: OutlineContent;
+  }
+}
+
+function getEmbeddedContent(): OutlineContent | null {
+  if (typeof window === 'undefined') return null;
+  const embedded = window.__INITIAL_CONTENT__;
+  if (embedded && Array.isArray(embedded.sections)) {
+    return { ...DEFAULT_CONTENT, ...embedded };
+  }
+  return null;
+}
+
 export function App() {
-  const [content, setContent] = useState<OutlineContent>(
-    () => readLocalDraft() ?? DEFAULT_CONTENT
-  );
+  const [content, setContent] = useState<OutlineContent>(() => {
+    const embedded = getEmbeddedContent();
+    if (!isLocalDev() && embedded) return embedded;
+    return readLocalDraft() ?? embedded ?? DEFAULT_CONTENT;
+  });
   const [editMode, setEditMode] = useState<boolean>(() => {
     if (typeof window === 'undefined') return false;
     const param = new URLSearchParams(window.location.search).get('edit');
@@ -107,6 +124,11 @@ export function App() {
   };
 
   useEffect(() => {
+    // On production builds, content is already pre-rendered and embedded in index.html
+    if (!isLocalDev() && getEmbeddedContent()) {
+      return;
+    }
+
     let cancelled = false;
     const localDraft = readLocalDraft();
 
